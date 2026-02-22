@@ -1,0 +1,17 @@
+plugins {
+  id("java")
+}
+
+repositories {
+  mavenCentral()
+  maven { url = "deps" }
+}
+
+dependencies {
+  implementation("jtamaro:lib:26.0.0")
+  testImplementation("junit:junit:4.13.2")
+}
+
+java {
+  toolchain.languageVersion.set(JavaLanguageVersion.of(25))
+}

@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "jtamaro",
+    "module": "lib",
+    "version": "26.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "lib-26.0.0.jar",
+          "url": "lib-26.0.0.jar",
+          "size": 169477,
+          "sha512": "bc85eac9b54fa3069790f7182e6bffa25053e15c5ab0bbdc5b8829041f09e467b86883112a4e64a25cd0698faf4de880b9a98361b3d3dca848aa2af8f6331cd8",
+          "sha256": "a346cd31c9be1f144ed8ceb0077dbaca327ed3def63c879dc0b767dae2b9e18c",
+          "sha1": "b9c2dda8eef2700d4208d9d8e9c00fc1df9fb4c7",
+          "md5": "031cd9a1826e26218e10b55a93bdd0a3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lib-26.0.0.jar",
+          "url": "lib-26.0.0.jar",
+          "size": 169477,
+          "sha512": "bc85eac9b54fa3069790f7182e6bffa25053e15c5ab0bbdc5b8829041f09e467b86883112a4e64a25cd0698faf4de880b9a98361b3d3dca848aa2af8f6331cd8",
+          "sha256": "a346cd31c9be1f144ed8ceb0077dbaca327ed3def63c879dc0b767dae2b9e18c",
+          "sha1": "b9c2dda8eef2700d4208d9d8e9c00fc1df9fb4c7",
+          "md5": "031cd9a1826e26218e10b55a93bdd0a3"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lib-26.0.0-javadoc.jar",
+          "url": "lib-26.0.0-javadoc.jar",
+          "size": 4331826,
+          "sha512": "793c3105ee7370f7f08eefb9720e5c412787c5e8701f505dc1cf24e37e8c13dfcbcca057b7c47fca75103064f88099c4ba87087f75a1d9094f6378e51c0b5cf2",
+          "sha256": "4728426dabf628e520133d1489d7b9167c345f935c763363b546cb83b94ad9c5",
+          "sha1": "e528b6c37e283181e8704bbf60a7554225f2ddf4",
+          "md5": "e988690ec512b9d8036fbe632dd4cb04"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lib-26.0.0-sources.jar",
+          "url": "lib-26.0.0-sources.jar",
+          "size": 87121,
+          "sha512": "546838f48ddc7c3a049250affd315ae4e227b45b1b696ff2ac697a2b0fa8c972a2a1d66ff1600b18e94f1e1683cd43df3cbaaba91604aa5d769cf4696d80c4e4",
+          "sha256": "b35d2f1bca542da2203a58cfec03e79d3a4d57286f8daa8be6c010c39a2d177b",
+          "sha1": "236e4128abae66a61f6a36f3d3def4d2968556af",
+          "md5": "54baad40a97acf84d64d568debe34c84"
+        }
+      ]
+    }
+  ]
+}

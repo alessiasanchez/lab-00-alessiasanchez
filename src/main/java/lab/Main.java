@@ -9,6 +9,6 @@ public final class Main {
 
   public static void helloWorld() {
     // Edit with your name
-    show(text("Welcome to PF2 2026, YOUR NAME HERE!", SANS_SERIF, 20, BLACK));
+    show(text("Welcome to PF2 2026, ALESSIA!", SANS_SERIF, 20, BLACK));
   }
 }
